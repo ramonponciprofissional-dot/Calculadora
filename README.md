@@ -23,7 +23,7 @@ Calculadora com interface gráfica desenvolvida em Java.
    git clone https://github.com/ramonponciprofissional-dot/Calculadora.git
    ```
 2. Abra o projeto na sua IDE (IntelliJ, Eclipse ou VS Code).
-3. Execute a classe principal. [CONFIRMAR o nome da classe, por exemplo `Main`]
+3. Execute a classe principal. [Calc.java]
 
 ## Aprendizados
 
